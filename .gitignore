@@ -1,0 +1,7 @@
+# Local Netlify folder
+.netlify
+
+# Secrets and dependencies (never commit)
+backend/node_modules/
+backend/.env
+*.pem
